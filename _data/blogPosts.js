@@ -10,7 +10,7 @@ function excerpt(text, max = 300) {
 }
 
 export default async function () {
-	const url = "https://tcandk-feed.esteemed.workers.dev/";
+	const url = "https://tcandk-feed.volkmansoftware.workers.dev/";
   const feed = await parser.parseURL(url);
 
   return feed.items.slice(0, 10).map(p => ({
